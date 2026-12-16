@@ -86,7 +86,7 @@ M'ha sorprès que sigui tan fàcil crear i publicar un article a Conduit. També
 
 #### Captura de pantalla
 
-![Perfil d'autor](img/autor.png)
+![Perfil d'autor](img/autor.PNG)
 
 
 ## 2. Històries d'usuari
