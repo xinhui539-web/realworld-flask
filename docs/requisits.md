@@ -30,7 +30,18 @@ M'ha sorprès que sigui tan fàcil crear i publicar un article a Conduit. També
 
 ## 2. Històries d'usuari
 
+
+| Acció | Història d'usuari |
+| --- | --- |
+| He entrat a Conduit amb el meu compte i he fet clic a **New Article** per crear un article nou. He escrit un títol, una descripció i un text. | Com a autor, vull crear un article per compartir informació amb altres usuaris. |
+| He entrat al meu article i he fet clic a **Edit Article** per modificar-lo. He canviat el text i he guardat els canvis correctament. | Com a autor, vull editar els meus articles per corregir errors o actualitzar la informació. |
+| He escrit un comentari al meu article i després he fet clic a la icona de la paperera per eliminar-lo. | Com a autor, vull eliminar els meus comentaris per retirar els que ja no vull mantenir. |
+| He entrat al meu article i he fet clic a **Delete Article** per eliminar-lo. Després he comprovat que l'article havia desaparegut. | Com a autor, vull eliminar els meus articles per retirar contingut que ja no vull compartir. |
+| He intentat eliminar un comentari d'un altre usuari, però no apareixia la icona de la paperera. | Com a autor, vull que només el propietari d'un comentari pugui eliminar-lo per respectar els permisos de cada usuari. |
+
+
 ## 3. Criteris d'acceptació
+
 
 ## 4. Prioritats
 
