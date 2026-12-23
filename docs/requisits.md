@@ -432,6 +432,7 @@ Els usuaris poden continuar consultant els articles publicats des de Global Feed
 Per aquest motiu, crec que aquesta funcionalitat es pot implementar més endavant.
 
 **Xinhui Wang - RF-14: Consultar el feed personal**
+
 Considero que seguir altres autors hauria de ser una funcionalitat opcional, ja que, tot i que millora l'experiència dels usuaris, es poden llegir, publicar i comentar articles sense seguir ningú. Per aquest motiu, crec que és més important desenvolupar primer les funcionalitats principals de Conduit i deixar aquesta per a més endavant.
 
 
